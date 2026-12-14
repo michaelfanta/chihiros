@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **WRGB II lamps named `DYNP90…`:** a lamp that advertises with this Bluetooth name is detected as WRGB II (red, green, blue) and discovered by Home Assistant. Before, discovery skipped it and an existing entry showed up as C II RGB.
+
 ## 26.12.1 – 03.12.2026
 
 - **Lite controllers keep their weekday schedule after a power cut:** A II, Z Light TINY (DYZSD), Terrarium Egg and Commander 1 only run their schedule after a power cut when it is written again. This already happened for a schedule set with `chihiros.set_auto_curve`; a schedule set with `chihiros.set_weekday_schedule` is now written again too.

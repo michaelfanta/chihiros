@@ -31,6 +31,10 @@
       "connectable": true
     },
     {
+      "local_name": "DYNP90*",
+      "connectable": true
+    },
+    {
       "local_name": "DYNW30*",
       "connectable": true
     },

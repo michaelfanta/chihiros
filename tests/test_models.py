@@ -51,6 +51,7 @@ def test_model_table():
     assert models.detect_light("DYNA2N1234").name == "A II"
     assert models.detect_light("DYWPRO60ABC").layout == models.WRGB
     assert models.detect_light("DYNW60ABC").layout == models.RGB  # WRGB II (regular) has three channels
+    assert models.detect_light("DYNP90ABC") is models.detect_light("DYNW90ABC")
     assert models.detect_light("dyvvd3abc").fan
     assert models.detect_light("DYNLED01").sea_led and not models.detect_light("DYLED01").sea_led
     assert models.detect_light("DYHET01") is None and models.detect_light("DYMIXR01") is None

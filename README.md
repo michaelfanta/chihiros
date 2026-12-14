@@ -29,7 +29,7 @@ The model is detected from the Bluetooth name, and Home Assistant discovers the 
 | C II RGB | `DYNCRGP`, `DYNCRGB` | red, green, blue | ✓ |
 | Dosing pump, 1 to 8 channels | `DYDOSE` | | ✓ (4 channels) |
 | A II | `DYNA2`, `DYNA2N` | white | |
-| WRGB II | `DYWRGB`, `DYNT90`, `DYNW30`, `DYNW45`, `DYNW60`, `DYNW90`, `DYNW12P`, `DYNWRGB` | red, green, blue | |
+| WRGB II | `DYWRGB`, `DYNT90`, `DYNP90`, `DYNW30`, `DYNW45`, `DYNW60`, `DYNW90`, `DYNW12P`, `DYNWRGB` | red, green, blue | |
 | WRGB II Pro | `DYWPRO30` … `DYWPRO90`, `DYWPR120` | red, green, blue, white | |
 | WRGB II Slim | `DYSILN`, `DYSL30` … `DYSL120`, `DYSL12` | red, green, blue | |
 | WRGB VIVID III | `DYVVD3` | red, green, blue, white + fan | |
